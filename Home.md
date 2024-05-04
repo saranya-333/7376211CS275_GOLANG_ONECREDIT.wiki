@@ -1,0 +1,19 @@
+Welcome to the 7376211CS275_GOLANG_ONECREDIT wiki!
+
+# GO INSTALLATION
+* Downloaded the msi file of go language for windows operating system from [go_dev](https://go.dev/doc/install )
+* Installed the go language accepting the terms and conditions
+* Add the go path in system environment variable
+* In Visual Studio code, installed the go extension
+* All is set, now we can code in file name struct.go
+* Initialize the go module using command go mod init example
+* Run the file using command go run filename.go or build the file using “go build” command  and type “filename.exe”
+
+***
+Sample program 
+<img width="669" alt="sample" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/f5dd62ed-ecba-4aa5-a4e4-a0f4ab3aec6a">
+ple program
+
+<img width="445" alt="output1" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/3cb3036f-6666-49c8-8541-b39f0bfac7d8">
+
+* Ensured Docker desktop and Postman installation 
