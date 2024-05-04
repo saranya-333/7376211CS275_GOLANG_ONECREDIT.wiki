@@ -11,8 +11,9 @@ Welcome to the 7376211CS275_GOLANG_ONECREDIT wiki!
 
 ***
 Sample program 
+
+
 <img width="669" alt="sample" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/f5dd62ed-ecba-4aa5-a4e4-a0f4ab3aec6a">
-ple program
 
 <img width="445" alt="output1" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/3cb3036f-6666-49c8-8541-b39f0bfac7d8">
 
