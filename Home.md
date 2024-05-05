@@ -30,6 +30,10 @@ Sample program
 <img width="959" alt="color" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/e9f4d77d-2108-47f7-9dc7-5b4a5dfde84b">
 
 
+<img width="955" alt="Screenshot 2024-05-05 150618" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/ece870a9-b5c8-41f5-81c8-457dd840309a">
+
+
+
 
 
 
