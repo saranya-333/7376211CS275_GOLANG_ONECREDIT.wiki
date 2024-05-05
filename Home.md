@@ -19,7 +19,9 @@ output
 
 <img width="445" alt="output1" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/3cb3036f-6666-49c8-8541-b39f0bfac7d8">
 
+
 * Ensured Docker desktop and Postman installation 
+
 
 <img width="956" alt="postman" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/a45419cf-a942-4e13-bdb2-a57d81bf1aba">
 
@@ -32,11 +34,13 @@ output
 
 <img width="959" alt="name" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/d59cddd6-653f-4fb8-a90d-92b0c9edebd0">
 
-<img width="959" alt="color" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/e9f4d77d-2108-47f7-9dc7-5b4a5dfde84b">
+<img width="954" alt="Screenshot 2024-05-05 185928" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/a61ebb38-0106-4604-909c-542617942075">
+
 
 ## Creating image in DOCKER
+
 * In the directory,create a docker file which contains information how to build image.
-* build the image using cmd "_docker build . -t image_name:tag"
+* build the image using cmd --->"_docker build . -t image_name:tag_"
  
 <img width="955" alt="Screenshot 2024-05-05 150618" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/ece870a9-b5c8-41f5-81c8-457dd840309a">
 
