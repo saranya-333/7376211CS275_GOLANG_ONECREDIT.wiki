@@ -18,3 +18,10 @@ Sample program
 <img width="445" alt="output1" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/3cb3036f-6666-49c8-8541-b39f0bfac7d8">
 
 * Ensured Docker desktop and Postman installation 
+
+
+<img width="955" alt="docker" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/85404930-b9ff-44d5-930d-2387adb95f5c">
+
+<img width="956" alt="postman" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/a45419cf-a942-4e13-bdb2-a57d81bf1aba">
+
+
