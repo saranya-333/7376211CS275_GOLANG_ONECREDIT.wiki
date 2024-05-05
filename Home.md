@@ -20,9 +20,9 @@ Sample program
 * Ensured Docker desktop and Postman installation 
 
 
-<img wi
+
 <img width="959" alt="name" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/d59cddd6-653f-4fb8-a90d-92b0c9edebd0">
-dth="955" alt="docker" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/85404930-b9ff-44d5-930d-2387adb95f5c">
+<img width="955" alt="docker" src="https://github.com/saranya-333/7376211CS275_GOLANG_ONECREDIT/assets/102480224/85404930-b9ff-44d5-930d-2387adb95f5c">
 
 
 
